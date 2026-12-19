@@ -4,21 +4,13 @@
 
 `pi-notify-core` is a small shared library for Pi notification extensions.
 
-npm package: `@rbright/pi-notify-core`
+> **Retired.** This package is no longer maintained. It is no longer published to npm, and the repository will be archived.
 
 It provides:
 - turn-completion detection/wiring helpers (`agent_start`, `message_end`, `agent_end`)
 - deterministic text sanitization/truncation for notifications
 
 Pi agent project: https://github.com/badlogic/pi-mono
-
-## Install
-
-```bash
-bun add @rbright/pi-notify-core
-# or
-npm install @rbright/pi-notify-core
-```
 
 ## Usage
 
@@ -64,20 +56,3 @@ just check
 just precommit-install
 just precommit-run
 ```
-
-## Publishing
-
-Manual publish (`@rbright/pi-notify-core`):
-
-```bash
-bun run check
-bun run build
-npm publish --access public
-```
-
-Automated publish is available via GitHub Actions (`.github/workflows/publish.yml`) and runs on:
-- `workflow_dispatch`
-- tag pushes matching `v*`
-
-Required repository secret:
-- `NPM_TOKEN` (npm token with publish permission)
